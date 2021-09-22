@@ -59,4 +59,4 @@ Why AlertOps Is a Must-Have Tool for MSPs
 AlertOps is a must-have for MSPs that want to track incidents and minimize their impact and our platform works seamlessly with ConnectWise and other MSP tools, so service providers can instantly incorporate it into their everyday operations. Also, our platform helps MSPs speed up and improve incident response and ensure they can provide their customers with the services and support they deserve 24/7.
 
 
-Reference : https://alertops.com/msp-tools/
+Reference : https://alertops.com/
